@@ -1,3 +1,7 @@
+<?php
+$procesoAdmisionSeleccionado = $procesoAdmisionSeleccionado ?? null;
+$programaSeleccionado = $programaSeleccionado ?? null;
+?>
 <div class="row">
     <div class="col-md-4 mb-2">
         <label class="form-label">Proceso Admision *</label>

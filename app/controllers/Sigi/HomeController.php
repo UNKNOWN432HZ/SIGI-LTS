@@ -39,6 +39,10 @@ class HomeController extends Controller
             header('Location: ' . BASE_URL . '/intranet');
             exit;
         }
+        $periodo = null;
+        $sedes_count = 0;
+        $programas = 0;
+        $docentes = 0;
         if (\Core\Auth::esAdminSigi()):
             $db = (new Model())->getDB();
             // 1. Periodo actual

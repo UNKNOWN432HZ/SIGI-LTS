@@ -189,6 +189,7 @@ class EstudiantesController extends Controller
                 'id_periodo'          => $isNuevo ? ($_SESSION['sigi_periodo_actual_id'] ?? 0) : $_POST['id_periodo'],
             ];
 
+            $estudiante = $estudiante ?? [];
             // Validación de duplicados
             if ($this->model->existeDni($data['dni'], $data['id'])) {
                 $errores[] = "Ya existe un estudiante registrado con este DNI.";

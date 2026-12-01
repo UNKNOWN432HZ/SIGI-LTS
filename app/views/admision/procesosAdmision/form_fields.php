@@ -1,3 +1,7 @@
+<?php
+$periodoSeleccionado = $periodoSeleccionado ?? null;
+$sedeSeleccionada = $sedeSeleccionada ?? null;
+?>
 <div class="row">
     <div class="col-md-4 mb-2">
         <label class="form-label">Nombre *</label>

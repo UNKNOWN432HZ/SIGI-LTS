@@ -1,3 +1,7 @@
+<?php
+$isEdit = $isEdit ?? false;
+$data = $data ?? [];
+?>
 <div class="row">
     <div class="col-md-6 mb-2">
         <label class="form-label">Docente</label>

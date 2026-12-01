@@ -387,6 +387,7 @@ class MatriculaController extends Controller
 
     public function eliminarDetalle($id_detalle)
     {
+        $id_matricula = null;
         $periodo = $this->objPeriodoAcademico->getPeriodoVigente($_SESSION['sigi_periodo_actual_id']);
         $periodo_vigente = ($periodo && $periodo['vigente']);
         if ($periodo_vigente) {

@@ -1,3 +1,6 @@
+<?php
+$IsEdit = $IsEdit ?? false;
+?>
 <div class="row">
     <div class="col-8 row">
         <h5 class="col-12 mb-3">Información Personal</h5>
