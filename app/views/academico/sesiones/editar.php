@@ -1,4 +1,14 @@
-<?php require __DIR__ . '/../../layouts/header.php'; ?>
+<?php
+/**
+ * @var array $activEval
+ * @var array $datosUnidad
+ * @var int $id_programacion
+ * @var array $momentos
+ * @var bool $periodo_vigente
+ * @var bool $permitido
+ * @var array $sesion
+ */
+require __DIR__ . '/../../layouts/header.php'; ?>
 <?php if ($permitido): ?>
     <div class="card p-4 shadow-sm rounded-3 mt-3">
         <a class="btn btn-danger btn-sm btn-block col-sm-1 col-md-2 mb-1" href="<?= BASE_URL; ?>/academico/sesiones/ver/<?= $id_programacion; ?>">Regresar</a>

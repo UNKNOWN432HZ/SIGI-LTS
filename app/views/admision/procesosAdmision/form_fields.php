@@ -1,4 +1,10 @@
 <?php
+/**
+ * @var array $periodos
+ * @var array $proceso
+ * @var array $sedes
+ * @var array $tiposModalidades
+ */
 $periodoSeleccionado = $periodoSeleccionado ?? null;
 $sedeSeleccionada = $sedeSeleccionada ?? null;
 ?>

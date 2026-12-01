@@ -1,4 +1,11 @@
-<?php require __DIR__ . '/../../layouts/header.php'; ?>
+<?php
+/**
+ * @var array $datosGenerales
+ * @var int $id_programacion
+ * @var bool $periodo_vigente
+ * @var bool $permitido
+ */
+require __DIR__ . '/../../layouts/header.php'; ?>
 <?php if ((\Core\Auth::esDocenteAcademico() || \Core\Auth::esAdminAcademico()) && $permitido): ?>
     <!-- page content -->
     <div class="card p-2">

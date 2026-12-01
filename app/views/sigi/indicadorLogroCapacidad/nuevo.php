@@ -1,4 +1,8 @@
-<?php require __DIR__ . '/../../layouts/header.php'; ?>
+<?php
+/**
+ * @var int $id_capacidad
+ */
+require __DIR__ . '/../../layouts/header.php'; ?>
 <?php if (\Core\Auth::esAdminSigi()): ?>
     
     <div class="card p-2">

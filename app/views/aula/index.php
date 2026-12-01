@@ -1,4 +1,8 @@
-<?php require __DIR__ . '/../layouts/header.php'; ?>
+<?php
+/**
+ * @var string $periodo
+ */
+require __DIR__ . '/../layouts/header.php'; ?>
 
 <h3 class="mb-4">AULA VIRTUAL</h3>
 

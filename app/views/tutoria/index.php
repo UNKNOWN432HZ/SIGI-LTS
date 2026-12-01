@@ -1,4 +1,10 @@
-<?php require __DIR__ . '/../layouts/header.php'; ?>
+<?php
+/**
+ * @var mixed $docentes
+ * @var string $periodo
+ * @var int $uds_count
+ */
+require __DIR__ . '/../layouts/header.php'; ?>
 
 <h3 class="mb-4">SISTEMA DE TUTORIA</h3>
 

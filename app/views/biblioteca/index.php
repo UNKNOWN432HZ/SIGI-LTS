@@ -1,4 +1,12 @@
-<?php require __DIR__ . '/../layouts/header.php'; ?>
+<?php
+/**
+ * @var mixed $docentes
+ * @var string $periodo
+ * @var mixed $programas
+ * @var int $sedes_count
+ * @var int $uds_count
+ */
+require __DIR__ . '/../layouts/header.php'; ?>
 <h3 class="mb-4">BIBLIOTECA VIRTUAL</h3>
 <?php if (!\Core\Auth::esAdminBiblioteca() && \Core\Auth::tieneRolEnBiblioteca()): ?>
   <h4 class="mb-4">Ultimos Libros Leídos</h4>

@@ -1,3 +1,18 @@
+<?php
+/**
+ * @var mixed $dni
+ * @var bool $estado
+ * @var array $estudiante
+ * @var int $id_periodo_selected
+ * @var int $id_plan_selected
+ * @var int $id_programa_selected
+ * @var int $id_sede_selected
+ * @var array $periodos
+ * @var array $planes
+ * @var array $programas
+ * @var array $sedes
+ */
+?>
 <div class="row">
     <div class="col-md-3 mb-2">
         <label class="form-label">Tipo Documento</label>

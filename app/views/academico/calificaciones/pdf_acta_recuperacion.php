@@ -1,4 +1,12 @@
 <?php
+/**
+ * @var array $datosGenerales
+ * @var array $datosSistema
+ * @var array $estudiantes
+ * @var \TCPDF $pdf
+ * @var bool $permitido
+ * @var array $recuperaciones
+ */
 if (!$permitido) {
 ?>
     <h1>No tienes permiso para imprimir el silabo</h1>

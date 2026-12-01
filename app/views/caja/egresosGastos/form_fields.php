@@ -1,3 +1,14 @@
+<?php
+/**
+ * @var array $CentrosCostos
+ * @var array $Cuentas
+ * @var array $MediosPago
+ * @var array $Proveedores
+ * @var array $RubrosEgreso
+ * @var array $TiposDocumentos
+ * @var array $data
+ */
+?>
 <div class="row">
   <div class="col-md-2 p-1">
     <label class="form-label">Correlativo</label>

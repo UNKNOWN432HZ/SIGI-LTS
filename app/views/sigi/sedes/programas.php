@@ -1,4 +1,10 @@
-<?php require __DIR__ . '/../../layouts/header.php'; ?>
+<?php
+/**
+ * @var array $programas
+ * @var mixed $programas_sede
+ * @var array $sede
+ */
+require __DIR__ . '/../../layouts/header.php'; ?>
 <?php if (\Core\Auth::esAdminSigi()): ?>
 <div class="card p-2">
     <h4>Programas de Estudio de la Sede: <span class="text-primary"><?= htmlspecialchars($sede['nombre']) ?></span></h4>

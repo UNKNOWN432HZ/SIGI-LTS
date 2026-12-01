@@ -1,4 +1,8 @@
-<?php require __DIR__ . '/../../layouts/header.php'; ?>
+<?php
+/**
+ * @var array $usuarios
+ */
+require __DIR__ . '/../../layouts/header.php'; ?>
 <?php if (\Core\Auth::esAdminBiblioteca()): ?>
     <div class="card p-3">
         <h3 class="mb-3"><i class="fa fa-history text-primary"></i> Reporte de Auditoría y Lecturas</h3>

@@ -1,4 +1,8 @@
 <?php
+/**
+ * @var array $expedientes
+ * @var array $metadatos
+ */
 $sedeNombre = !empty($metadatos['sede']['nombre']) ? htmlspecialchars($metadatos['sede']['nombre']) : 'HUANTA';
 $progNombre = !empty($metadatos['programa']['nombre']) ? htmlspecialchars($metadatos['programa']['nombre']) : 'TODOS LOS PROGRAMAS';
 $progTipo   = !empty($metadatos['programa']['tipo']) ? htmlspecialchars($metadatos['programa']['tipo']) : 'MODULAR';

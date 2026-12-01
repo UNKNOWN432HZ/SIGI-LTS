@@ -1,4 +1,13 @@
-<?php require __DIR__ . '/../../layouts/header.php'; ?>
+<?php
+/**
+ * @var array $estudiante
+ * @var array $matricula
+ * @var bool $periodo_vigente
+ * @var mixed $semestreActual
+ * @var array $semestresDisponibles
+ * @var array $unidadesDisponibles
+ */
+require __DIR__ . '/../../layouts/header.php'; ?>
 <?php if (\Core\Auth::esAdminAcademico()): ?>
     <?php if ($periodo_vigente): ?>
         <div class="card p-4 shadow-sm rounded-3">

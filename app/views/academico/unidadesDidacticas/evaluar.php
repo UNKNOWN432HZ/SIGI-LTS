@@ -1,4 +1,10 @@
-<?php require __DIR__ . '/../../layouts/header.php'; ?>
+<?php
+/**
+ * @var array $docentes
+ * @var array $periodo
+ * @var array $programas
+ */
+require __DIR__ . '/../../layouts/header.php'; ?>
 <?php if (\Core\Auth::esAdminAcademico() || \Core\Auth::esCoordinadorPEAcademico()): ?>
     <div class="card p-2">
         <h3 class="mb-2">Evaluaciones</h3>

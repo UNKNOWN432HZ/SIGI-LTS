@@ -1,4 +1,17 @@
 <?php
+/**
+ * @var array $datosSistema
+ * @var array $estudiantes
+ * @var array $estudiantes_inhabilitados
+ * @var array $evaluacionesEstudiante
+ * @var string $nombreIndicador
+ * @var string $nombreUnidadDidactica
+ * @var int $nro_calificacion
+ * @var \TCPDF $pdf
+ * @var bool $permitido
+ * @var array $promedioFinal
+ * @var array $promediosEvaluacion
+ */
 if (!$permitido) {
 ?>
     <h1>No tienes permiso para imprimir el documento</h1>

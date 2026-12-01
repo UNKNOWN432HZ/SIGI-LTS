@@ -1,4 +1,13 @@
 <?php
+/**
+ * @var array $capacidades
+ * @var array $competenciasTransversales
+ * @var array $competenciasUnidadDidactica
+ * @var array $datosGenerales
+ * @var bool $permitido
+ * @var array $sesiones
+ * @var array $silabo
+ */
 if (!$permitido) {
 ?>
     <h1>No tienes permiso para imprimir el silabo</h1>

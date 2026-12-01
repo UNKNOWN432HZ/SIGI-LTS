@@ -1,4 +1,11 @@
-<?php require __DIR__ . '/../../layouts/header.php'; ?>
+<?php
+/**
+ * @var array $detalle
+ * @var array $estudiante
+ * @var int $id_matricula
+ * @var bool $periodo_vigente
+ */
+require __DIR__ . '/../../layouts/header.php'; ?>
 <?php if (\Core\Auth::esAdminAcademico()): ?>
     <div class="card p-2">
         <h4 class="mb-3 mt-2 text-center">Detalle de Matrícula - <?= htmlspecialchars($estudiante['apellidos_nombres']) ?></h4>

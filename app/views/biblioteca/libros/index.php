@@ -1,4 +1,8 @@
-<?php require __DIR__ . '/../../layouts/header.php'; ?>
+<?php
+/**
+ * @var array $sistema
+ */
+require __DIR__ . '/../../layouts/header.php'; ?>
 
 <style>
     /* Estilos para emular la paginación circular */

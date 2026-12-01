@@ -1,4 +1,41 @@
 <?php
+/**
+ * @var mixed $aprobados_h
+ * @var mixed $aprobados_m
+ * @var mixed $aprobados_ph
+ * @var mixed $aprobados_pm
+ * @var mixed $aprobados_pt
+ * @var mixed $aprobados_t
+ * @var mixed $avance_curricular
+ * @var array $datosGenerales
+ * @var array $datosSistema
+ * @var mixed $desaprobados_h
+ * @var mixed $desaprobados_m
+ * @var mixed $desaprobados_ph
+ * @var mixed $desaprobados_pm
+ * @var mixed $desaprobados_pt
+ * @var mixed $desaprobados_t
+ * @var mixed $docente
+ * @var mixed $modulo
+ * @var \TCPDF $pdf
+ * @var string $periodo_nombre
+ * @var bool $permitido
+ * @var mixed $porc_hombres
+ * @var mixed $porc_mujeres
+ * @var mixed $programa
+ * @var mixed $retirados_h
+ * @var mixed $retirados_m
+ * @var mixed $retirados_ph
+ * @var mixed $retirados_pm
+ * @var mixed $retirados_pt
+ * @var mixed $retirados_t
+ * @var mixed $sesiones_no_desarrolladas
+ * @var int $total_hombres
+ * @var int $total_mujeres
+ * @var int $total_todos
+ * @var mixed $ultima_clase
+ * @var mixed $unidad
+ */
 if (!$permitido) {
 ?>
     <h1>No tienes permiso para imprimir el Informe Final</h1>

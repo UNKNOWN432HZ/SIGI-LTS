@@ -1,4 +1,10 @@
-<?php require __DIR__ . '/../../layouts/header.php'; ?>
+<?php
+/**
+ * @var array $criterios
+ * @var array $encuesta
+ * @var array $preguntas
+ */
+require __DIR__ . '/../../layouts/header.php'; ?>
 
 <div class="row">
     <div class="col-12">

@@ -1,4 +1,8 @@
-<?php require __DIR__ . '/../../layouts/header.php'; ?>
+<?php
+/**
+ * @var array $libro
+ */
+require __DIR__ . '/../../layouts/header.php'; ?>
 <?php
 $cover = !empty($libro['portada_url']) ? $libro['portada_url'] : (BASE_URL . '/assets/img/book-placeholder.png');
 

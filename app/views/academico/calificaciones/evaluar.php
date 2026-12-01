@@ -1,4 +1,24 @@
 <?php
+/**
+ * @var array $datos_seccion_moodle
+ * @var array $estudiantes
+ * @var array $estudiantes_inhabilitados
+ * @var array $evaluacionesEstudiante
+ * @var array $final_modules
+ * @var int $id_programacion_ud
+ * @var array $indicadores_capacidad
+ * @var string $nombreIndicador
+ * @var string $nombreUnidadDidactica
+ * @var int $nro_calificacion
+ * @var array $periodo_vigente
+ * @var bool $permitido
+ * @var array $programacion
+ * @var array $promedioFinal
+ * @var array $promediosEvaluacion
+ * @var array $rubricas_docente
+ * @var array $vinculosActivos
+ * @var mixed $vinculosOcupados
+ */
 $module = 'academico';
 require __DIR__ . '/../../layouts/header.php';
 ?>

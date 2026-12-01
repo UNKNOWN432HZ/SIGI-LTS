@@ -1,3 +1,8 @@
+<?php
+/**
+ * @var array $programa
+ */
+?>
 <div class="mb-3">
     <label class="form-label">Código *</label>
     <input type="text" name="codigo" class="form-control" maxlength="10" required

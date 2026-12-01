@@ -1,4 +1,8 @@
-<?php require __DIR__ . '/../../layouts/header.php'; ?>
+<?php
+/**
+ * @var array $programas
+ */
+require __DIR__ . '/../../layouts/header.php'; ?>
 <?php if (\Core\Auth::esAdminAcademico()): ?>
     <div class="card p-3">
         <h4 class="mb-2">Licencias de estudios</h4>

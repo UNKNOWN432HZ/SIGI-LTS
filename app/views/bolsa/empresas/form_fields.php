@@ -1,3 +1,8 @@
+<?php
+/**
+ * @var array $oferta
+ */
+?>
     <div class="col-md-6 mb-2">
         <label class="form-label">Ubicación</label>
         <input type="text" name="ubicacion" class="form-control" maxlength="200" placeholder="Ejemplo: Huanta, Ayacucho" value="<?= htmlspecialchars($oferta['ubicacion'] ?? '') ?>" required>

@@ -1,4 +1,11 @@
 <?php
+/**
+ * @var array $datosSistema
+ * @var array $estudiantes
+ * @var array $info
+ * @var \TCPDF $pdf
+ * @var array $uds
+ */
 $html = ob_get_clean();
 $pdf->writeHTML($html, true, false, true, false, '');
 $logoMineduPath = (__DIR__ . '/../../../../public/img/logo_minedu.jpeg');

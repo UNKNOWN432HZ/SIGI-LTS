@@ -1,4 +1,12 @@
-<?php require __DIR__ . '/../../layouts/header.php'; ?>
+<?php
+/**
+ * @var array $docentes
+ * @var int $id_docente_selected
+ * @var int $id_programa_selected
+ * @var bool $periodo_vigente
+ * @var array $programas
+ */
+require __DIR__ . '/../../layouts/header.php'; ?>
 <?php if (\Core\Auth::esAdminAcademico()): ?>
     <?php if ($periodo_vigente): ?>
         <div class="card p-2">

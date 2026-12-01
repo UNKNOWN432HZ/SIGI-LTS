@@ -1,4 +1,13 @@
-<?php require __DIR__ . '/../../layouts/header.php'; ?>
+<?php
+/**
+ * @var array $infoUD
+ * @var bool $periodo_vigente
+ * @var bool $permitido
+ * @var array $programacion
+ * @var array $programas
+ * @var mixed $silaboDestino
+ */
+require __DIR__ . '/../../layouts/header.php'; ?>
 
 <?php if ($permitido): ?>
     <div class="card p-3">

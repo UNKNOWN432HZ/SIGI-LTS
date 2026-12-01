@@ -1,4 +1,10 @@
-<?php require __DIR__ . '/../layouts/header.php'; ?>
+<?php
+/**
+ * @var array $datos_sistema
+ * @var int $id_moodle
+ * @var array $sistemas
+ */
+require __DIR__ . '/../layouts/header.php'; ?>
 <?php if (!empty($_SESSION['flash_error'])) : ?>
   <div class="alert alert-danger alert-dismissible">
     <?= $_SESSION['flash_error'] ?>

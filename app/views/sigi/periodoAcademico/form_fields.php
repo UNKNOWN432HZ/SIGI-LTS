@@ -1,3 +1,9 @@
+<?php
+/**
+ * @var array $directores
+ * @var array $periodo
+ */
+?>
 <div class="row">
     <div class="col-md-3 mb-2">
         <label class="form-label">Nombre *</label>

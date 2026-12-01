@@ -1,4 +1,13 @@
 <?php
+/**
+ * @var array $datoDirector
+ * @var array $datosGenerales
+ * @var array $datosSistema
+ * @var mixed $e
+ * @var \TCPDF $pdf
+ * @var bool $permitido
+ * @var array $silabo
+ */
 if (!$permitido) {
 
 ?>

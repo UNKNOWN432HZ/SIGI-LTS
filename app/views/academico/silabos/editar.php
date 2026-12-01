@@ -1,4 +1,17 @@
-<?php require __DIR__ . '/../../layouts/header.php'; ?>
+<?php
+/**
+ * @var array $capacidades
+ * @var array $competenciasTransversales
+ * @var array $competenciasUnidadDidactica
+ * @var array $datosGenerales
+ * @var mixed $e
+ * @var bool $esCoordinadorPE
+ * @var array $indicadoresLogroCapacidad
+ * @var bool $permitido
+ * @var array $sesiones
+ * @var array $silabo
+ */
+require __DIR__ . '/../../layouts/header.php'; ?>
 <?php
 $horario_raw = $silabo['horario'] ?? '';
 if (class_exists(\App\Helpers\HorarioHelper::class)) {

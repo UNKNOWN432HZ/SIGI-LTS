@@ -1,4 +1,18 @@
-<?php require __DIR__ . '/../../layouts/header.php'; ?>
+<?php
+/**
+ * @var array $cap
+ * @var int $id_modulo_selected
+ * @var int $id_plan_selected
+ * @var int $id_programa_selected
+ * @var int $id_semestre_selected
+ * @var array $modulos
+ * @var array $planes
+ * @var array $programas
+ * @var array $semestres
+ * @var array $sistema
+ * @var array $unidades
+ */
+require __DIR__ . '/../../layouts/header.php'; ?>
 <form id="formUpload" class="card p-3" enctype="multipart/form-data" autocomplete="off">
     <div id="uploadResult" class="mt-3"></div>
     <div class="row">

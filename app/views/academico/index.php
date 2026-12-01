@@ -1,4 +1,54 @@
-<?php require __DIR__ . '/../layouts/header.php'; ?>
+<?php
+/**
+ * @var array $alertasAcademicas
+ * @var array $alertasAcademicasAutoridad
+ * @var array $alertasAcademicasCoord
+ * @var array $alertasAsistencia
+ * @var array $alertasAsistenciaAutoridad
+ * @var array $alertasAsistenciaCoord
+ * @var mixed $chartCalificaciones
+ * @var mixed $chartCalificacionesAutoridad
+ * @var mixed $chartCalificacionesCoord
+ * @var mixed $chartLabels
+ * @var mixed $chartLabelsAutoridad
+ * @var mixed $chartLabelsCoord
+ * @var array $chartRendimiento
+ * @var array $chartRendimientoAutoridad
+ * @var array $chartRendimientoCoord
+ * @var mixed $chartSesiones
+ * @var mixed $chartSesionesAutoridad
+ * @var mixed $chartSesionesCoord
+ * @var mixed $chartSilabosAutoridad
+ * @var mixed $chartTipoAutoridad
+ * @var mixed $docentes
+ * @var bool $esAutoridad
+ * @var bool $esCoordinador
+ * @var bool $esDirector
+ * @var bool $esDocente
+ * @var bool $esJUA
+ * @var int $id_periodo
+ * @var string $periodo
+ * @var string $periodoFiltroSeleccionado
+ * @var array $periodosAcademicos
+ * @var array $planesAutoridad
+ * @var array $planesCoordinador
+ * @var mixed $programaFiltroSeleccionado
+ * @var mixed $programas
+ * @var array $programasAutoridad
+ * @var array $programasComparativa
+ * @var array $programasCoordinador
+ * @var array $resumenAutoridad
+ * @var array $resumenCoordinador
+ * @var array $resumenDocente
+ * @var int $sedes_count
+ * @var array $semestresCatalogo
+ * @var string $tituloRol
+ * @var int $uds_count
+ * @var array $unidadesDetalle
+ * @var array $unidadesTablaAutoridad
+ * @var array $unidadesTablaCoord
+ */
+require __DIR__ . '/../layouts/header.php'; ?>
 
 <!-- Estilos personalizados para el Dashboard Académico -->
 <style>

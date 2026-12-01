@@ -1,4 +1,12 @@
-<?php require __DIR__ . '/../../layouts/header.php'; ?>
+<?php
+/**
+ * @var array $datosUnidad
+ * @var bool $esCoordinadorPE
+ * @var int $id_programacion
+ * @var bool $periodo_vigente
+ * @var bool $permitido
+ */
+require __DIR__ . '/../../layouts/header.php'; ?>
 <?php if ($permitido): 
     if($esCoordinadorPE){
         $permitido_editar = false;

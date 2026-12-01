@@ -1,4 +1,8 @@
-<?php require __DIR__ . '/../../layouts/header.php'; ?>
+<?php
+/**
+ * @var array $criterios
+ */
+require __DIR__ . '/../../layouts/header.php'; ?>
 
 <div class="row">
     <div class="col-12">

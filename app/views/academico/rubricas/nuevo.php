@@ -1,4 +1,7 @@
 <?php 
+/**
+ * @var array $unidades
+ */
 $module = 'academico';
 require __DIR__ . '/../../layouts/header.php'; 
 ?>

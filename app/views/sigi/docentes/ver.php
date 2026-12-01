@@ -1,4 +1,9 @@
-<?php require __DIR__ . '/../../layouts/header.php'; ?>
+<?php
+/**
+ * @var array $data
+ * @var array $docente
+ */
+require __DIR__ . '/../../layouts/header.php'; ?>
 
 <?php if (\Core\Auth::esAdminSigi()): ?>
   <h3>Detalles del Docente</h3>

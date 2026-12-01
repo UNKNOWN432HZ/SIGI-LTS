@@ -1,3 +1,8 @@
+<?php
+/**
+ * @var array $docente
+ */
+?>
 <!-- editar.php -->
 <?php require __DIR__ . '/../../layouts/header.php'; ?>
 <?php if (\Core\Auth::esAdminSigi()): ?>

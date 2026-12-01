@@ -1,4 +1,7 @@
 <?php
+/**
+ * @var array $docentes
+ */
 $isEdit = $isEdit ?? false;
 $data = $data ?? [];
 ?>

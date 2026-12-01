@@ -1,3 +1,8 @@
+<?php
+/**
+ * @var array $datosSistema
+ */
+?>
 <!DOCTYPE html>
 <html lang="es">
 

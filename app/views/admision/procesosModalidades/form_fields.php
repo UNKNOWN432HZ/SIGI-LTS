@@ -1,4 +1,9 @@
 <?php
+/**
+ * @var array $procesoModalidad
+ * @var array $procesosAdmision
+ * @var mixed $tipoModalidadSeleccionado
+ */
 $procesoAdmisionSeleccionado = $procesoAdmisionSeleccionado ?? null;
 ?>
 <div class="row">

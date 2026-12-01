@@ -1,4 +1,11 @@
-<?php require __DIR__ . '/../../layouts/header.php'; ?>
+<?php
+/**
+ * @var mixed $permisos_iniciales
+ * @var mixed $permisos_iniciales_estudiante
+ * @var array $sistema
+ * @var array $sistemas
+ */
+require __DIR__ . '/../../layouts/header.php'; ?>
 <?php if (\Core\Auth::esAdminSigi()): ?>
     <div class="container mt-4">
         <h3 class="mb-4">Datos del Sistema</h3>

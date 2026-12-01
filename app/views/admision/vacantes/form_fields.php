@@ -1,4 +1,11 @@
 <?php
+/**
+ * @var mixed $modalidadSeleccionado
+ * @var array $procesosAdmision
+ * @var array $programas
+ * @var mixed $tipoModalidadSeleccionado
+ * @var array $vacante
+ */
 $procesoAdmisionSeleccionado = $procesoAdmisionSeleccionado ?? null;
 $programaSeleccionado = $programaSeleccionado ?? null;
 ?>

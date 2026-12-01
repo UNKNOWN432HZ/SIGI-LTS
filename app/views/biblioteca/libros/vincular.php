@@ -1,4 +1,18 @@
-<?php require __DIR__ . '/../../layouts/header.php'; ?>
+<?php
+/**
+ * @var array $cap
+ * @var int $id_modulo_selected
+ * @var int $id_plan_selected
+ * @var int $id_programa_selected
+ * @var int $id_semestre_selected
+ * @var array $modulos
+ * @var array $planes
+ * @var array $programas
+ * @var array $semestres
+ * @var array $sistema
+ * @var array $unidades
+ */
+require __DIR__ . '/../../layouts/header.php'; ?>
 
 <div class="card p-2">
     <label class="form-label font-weight-bold">Vincular Libro a Unidad Didáctica:</label>

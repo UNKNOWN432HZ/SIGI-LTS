@@ -1,4 +1,14 @@
-<?php require __DIR__ . '/../../layouts/header.php'; ?>
+<?php
+/**
+ * @var array $empresas
+ * @var bool $esEstudiante
+ * @var array $estudianteInfo
+ * @var int $id_periodo_actual
+ * @var array $modulosDisponibles
+ * @var array $planesDisponibles
+ * @var array $programasDisponibles
+ */
+require __DIR__ . '/../../layouts/header.php'; ?>
 
 <div class="row align-items-center mb-4">
     <div class="col-md-8">

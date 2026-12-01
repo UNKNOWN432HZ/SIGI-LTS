@@ -1,3 +1,9 @@
+<?php
+/**
+ * @var int $id_competencia
+ * @var array $indicador
+ */
+?>
 <input type="hidden" name="id_competencia" value="<?= htmlspecialchars($id_competencia) ?>">
 <div class="mb-3">
     <label class="form-label">Correlativo *</label>

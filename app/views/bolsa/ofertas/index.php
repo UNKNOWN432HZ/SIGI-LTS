@@ -1,4 +1,9 @@
-<?php require __DIR__ . '/../../layouts/header.php'; ?>
+<?php
+/**
+ * @var array $empresas
+ * @var array $programas
+ */
+require __DIR__ . '/../../layouts/header.php'; ?>
 <?php if (\Core\Auth::esAdminBolsa()): ?>
 
     <div class="card p-2">

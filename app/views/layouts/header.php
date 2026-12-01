@@ -1,4 +1,8 @@
 <?php
+/**
+ * @var array $errores
+ * @var string $pageTitle
+ */
 
 use Core\Auth;
 

@@ -1,4 +1,22 @@
 <?php
+/**
+ * @var bool $esCoordinadorPE
+ * @var array $estudiantes
+ * @var array $estudiantes_inhabilitados
+ * @var int $id_programacion_ud
+ * @var array $indicadores_capacidad
+ * @var array $mostrar_calificaciones
+ * @var bool $mostrar_promedio_todos
+ * @var string $nombreUnidadDidactica
+ * @var mixed $nota_inasistencia
+ * @var mixed $nota_mostrar
+ * @var array $notas
+ * @var array $nros_calificacion
+ * @var array $periodo_vigente
+ * @var bool $permitido
+ * @var array $promedios
+ * @var array $recuperaciones
+ */
 $module = 'academico';
 require __DIR__ . '/../../layouts/header.php'; ?>
 

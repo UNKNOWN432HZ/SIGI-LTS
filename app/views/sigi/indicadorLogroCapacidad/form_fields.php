@@ -1,3 +1,9 @@
+<?php
+/**
+ * @var int $id_capacidad
+ * @var array $indicador
+ */
+?>
 <input type="hidden" name="id_capacidad" value="<?= htmlspecialchars($id_capacidad) ?>">
 <div class="mb-3">
     <label class="form-label">Código *</label>

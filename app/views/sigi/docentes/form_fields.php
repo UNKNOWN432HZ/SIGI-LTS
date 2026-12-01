@@ -1,4 +1,10 @@
 <?php
+/**
+ * @var array $docente
+ * @var array $programas
+ * @var array $roles
+ * @var array $sedes
+ */
 // Si llega sin definir, asume "false"
 $isEdit = $isEdit ?? false;
 ?>

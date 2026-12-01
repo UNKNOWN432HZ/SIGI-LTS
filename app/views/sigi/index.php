@@ -1,4 +1,11 @@
-<?php require __DIR__ . '/../layouts/header.php'; ?>
+<?php
+/**
+ * @var mixed $docentes
+ * @var string $periodo
+ * @var mixed $programas
+ * @var int $sedes_count
+ */
+require __DIR__ . '/../layouts/header.php'; ?>
 <?php if (\Core\Auth::esAdminSigi()): ?>
   <h3 class="mb-4">Dashboard SIGI</h3>
 

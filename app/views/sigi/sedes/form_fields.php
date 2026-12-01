@@ -1,3 +1,9 @@
+<?php
+/**
+ * @var array $responsables
+ * @var array $sede
+ */
+?>
 <div class="mb-3">
     <label class="form-label">Código Modular *</label>
     <input type="text" name="cod_modular" class="form-control" maxlength="20" required

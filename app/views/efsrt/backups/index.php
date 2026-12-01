@@ -1,4 +1,13 @@
-<?php require __DIR__ . '/../../layouts/header.php'; ?>
+<?php
+/**
+ * @var int $anios
+ * @var array $archivosCandidatos
+ * @var array $historial
+ * @var bool $puedeEjecutar
+ * @var mixed $totalArchivos
+ * @var mixed $totalBytesFormato
+ */
+require __DIR__ . '/../../layouts/header.php'; ?>
 
 <div class="row align-items-center mb-4">
     <div class="col-md-8">

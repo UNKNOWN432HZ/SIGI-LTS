@@ -1,4 +1,9 @@
-<?php require __DIR__ . '/../../layouts/header.php'; ?>
+<?php
+/**
+ * @var array $criterios
+ * @var array $evaluacion
+ */
+require __DIR__ . '/../../layouts/header.php'; ?>
 
 <div class="row justify-content-center">
     <div class="col-lg-10 col-xl-9">

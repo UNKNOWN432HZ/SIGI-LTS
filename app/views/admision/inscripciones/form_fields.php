@@ -1,4 +1,14 @@
 <?php
+/**
+ * @var array $inscripcion
+ * @var mixed $modalidadSeleccionado
+ * @var mixed $procesoAdmisionSeleccionado
+ * @var array $procesosAdmision
+ * @var mixed $programaSeleccionado
+ * @var array $programas
+ * @var array $requisitos
+ * @var mixed $tipoModalidadSeleccionado
+ */
 $IsEdit = $IsEdit ?? false;
 ?>
 <div class="row">

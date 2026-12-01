@@ -1,3 +1,10 @@
+<?php
+/**
+ * @var mixed $data
+ * @var array $datosSistema
+ * @var mixed $token
+ */
+?>
 <!DOCTYPE html>
 <html lang="es">
 

@@ -1,5 +1,9 @@
 <?php
 /**
+ * @var array $cab
+ * @var array $semana
+ */
+/**
  * Variables disponibles (inyectadas por el controlador):
  * - $cab    : ['programa','plan','semestre','turno','seccion','periodo'] (si getCabeceraNomina devolvió)
  * - $semana : [

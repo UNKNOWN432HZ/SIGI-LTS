@@ -1,4 +1,14 @@
 <?php
+/**
+ * @var array $asistencias
+ * @var bool $esCoordinadorPE
+ * @var array $estudiantes
+ * @var int $id_programacion_ud
+ * @var string $nombreUnidadDidactica
+ * @var array $periodo
+ * @var bool $permitido
+ * @var array $sesiones
+ */
 $module = 'academico';
 require __DIR__ . '/../../layouts/header.php';
 

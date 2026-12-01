@@ -1,4 +1,13 @@
-<?php require __DIR__ . '/../../layouts/header.php'; ?>
+<?php
+/**
+ * @var array $CentrosCostos
+ * @var array $Cuentas
+ * @var array $MediosPago
+ * @var array $Proveedores
+ * @var array $RubrosEgreso
+ * @var array $data
+ */
+require __DIR__ . '/../../layouts/header.php'; ?>
 <?php if (\Core\Auth::esAdminCaja()): ?>
     <div class="card p-2">
         <h3 class="mb-2">Egresos / Gastos</h3>

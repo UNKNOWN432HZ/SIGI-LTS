@@ -1,4 +1,12 @@
 <?php
+/**
+ * @var array $criterios
+ * @var array $datosSistema
+ * @var array $nivelesPuntajes
+ * @var \TCPDF $pdf
+ * @var bool $permitido
+ * @var array $rubrica
+ */
 if (!$permitido) {
 ?>
     <h1>No tienes permiso para imprimir este documento</h1>

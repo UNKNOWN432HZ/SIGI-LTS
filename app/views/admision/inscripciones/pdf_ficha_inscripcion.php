@@ -1,4 +1,12 @@
 <?php
+/**
+ * @var object $colegioProcedencia
+ * @var array $datosSede
+ * @var array $datosSistema
+ * @var array $inscripcion
+ * @var \TCPDF $pdf
+ * @var array $procesoAdmision
+ */
 $html = ob_get_clean();
 $pdf->writeHTML($html, true, false, true, false, '');
 $logoMineduPath = (__DIR__ . '/../../../../public/img/logo_minedu.jpeg');

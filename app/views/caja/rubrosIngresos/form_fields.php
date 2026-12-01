@@ -1,3 +1,9 @@
+<?php
+/**
+ * @var array $data
+ * @var bool $isEdit
+ */
+?>
 <div class="row">
   <div class="mb-2 col-md-12">
     <label class="form-label">Código *</label>

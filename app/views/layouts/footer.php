@@ -1,3 +1,8 @@
+<?php
+/**
+ * @var bool $logueado
+ */
+?>
 </div> <!-- container-fluid -->
 </div>
 <!-- End Page-content -->

@@ -1,3 +1,10 @@
+<?php
+/**
+ * @var array $empresas
+ * @var array $oferta
+ * @var array $programas
+ */
+?>
 <div class="row">
 
     <div class="col-md-5 mb-2">

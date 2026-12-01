@@ -1,3 +1,9 @@
+<?php
+/**
+ * @var array $constancia
+ * @var string $pageTitle
+ */
+?>
 <!DOCTYPE html>
 <html lang="es">
 <head>

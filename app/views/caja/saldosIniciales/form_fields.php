@@ -1,3 +1,8 @@
+<?php
+/**
+ * @var array $data
+ */
+?>
 <div class="row">
   <div class="mb-2 col-md-6">
     <label class="form-label">Año Mes *</label>

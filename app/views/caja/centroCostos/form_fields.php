@@ -1,3 +1,9 @@
+<?php
+/**
+ * @var array $data
+ * @var bool $isEdit
+ */
+?>
 <div class="mb-2">
     <label class="form-label">Código *</label>
     <input type="text" name="codigo" class="form-control" maxlength="20" required value="<?= htmlspecialchars($data['codigo'] ?? '') ?>">

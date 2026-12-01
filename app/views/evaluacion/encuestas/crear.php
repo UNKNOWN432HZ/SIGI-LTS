@@ -1,4 +1,11 @@
-<?php require __DIR__ . '/../../layouts/header.php'; ?>
+<?php
+/**
+ * @var mixed $idPeriodo
+ * @var string $periodoActualNombre
+ * @var array $programas
+ * @var bool $puedeVerTodos
+ */
+require __DIR__ . '/../../layouts/header.php'; ?>
 
 <div class="row justify-content-center">
     <div class="col-lg-9">

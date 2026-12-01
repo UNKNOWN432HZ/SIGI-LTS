@@ -1,3 +1,9 @@
+<?php
+/**
+ * @var array $plan
+ * @var array $programas
+ */
+?>
 <div class="mb-3">
     <label class="form-label">Programa de Estudio *</label>
     <select name="id_programa_estudios" class="form-control" required>

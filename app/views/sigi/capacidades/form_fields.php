@@ -1,3 +1,18 @@
+<?php
+/**
+ * @var array $cap
+ * @var array $competencias
+ * @var int $id_modulo_selected
+ * @var int $id_plan_selected
+ * @var int $id_programa_selected
+ * @var int $id_semestre_selected
+ * @var array $modulos
+ * @var array $planes
+ * @var array $programas
+ * @var array $semestres
+ * @var array $unidades
+ */
+?>
 <div class="row">
     <div class="col-md-6 mb-2">
         <label class="form-label">Programa de Estudio *</label>

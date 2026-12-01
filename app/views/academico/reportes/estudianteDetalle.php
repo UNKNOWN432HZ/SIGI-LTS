@@ -1,4 +1,11 @@
-<?php require __DIR__ . '/../../layouts/header.php'; ?>
+<?php
+/**
+ * @var array $proms
+ * @var array $tablaAsist
+ * @var array $tablaCalif
+ * @var array $udOrder
+ */
+require __DIR__ . '/../../layouts/header.php'; ?>
 <style>
   table.det {
     font-size: 10px;

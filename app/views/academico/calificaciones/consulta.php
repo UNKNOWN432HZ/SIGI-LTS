@@ -1,4 +1,12 @@
-<?php require __DIR__ . '/../../layouts/header.php'; ?>
+<?php
+/**
+ * @var array $proms
+ * @var array $tablaAsist
+ * @var array $tablaCalif
+ * @var array $udOrder
+ * @var mixed $ver
+ */
+require __DIR__ . '/../../layouts/header.php'; ?>
 
 <?php if($ver && \Core\Auth::esEstudianteAcademico()): ?>
 <style>

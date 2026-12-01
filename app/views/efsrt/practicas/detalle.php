@@ -1,4 +1,22 @@
-<?php require __DIR__ . '/../../layouts/header.php'; ?>
+<?php
+/**
+ * @var mixed $abiertoEstudiante
+ * @var mixed $abiertoSupervisor
+ * @var array $constancia
+ * @var array $cronogramaVigente
+ * @var array $documentos
+ * @var array $documentosMap
+ * @var bool $esAdmin
+ * @var bool $esCoordinador
+ * @var bool $esEstudiante
+ * @var bool $esSecretario
+ * @var bool $esSupervisor
+ * @var array $estadoExpediente
+ * @var array $historial
+ * @var array $practica
+ * @var array $supervisoresDisponibles
+ */
+require __DIR__ . '/../../layouts/header.php'; ?>
 
 <!-- Encabezado del Expediente -->
 <div class="row align-items-center mb-4">

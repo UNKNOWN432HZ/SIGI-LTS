@@ -1,3 +1,11 @@
+<?php
+/**
+ * @var array $docente
+ * @var array $permisos
+ * @var array $roles
+ * @var array $sistemas
+ */
+?>
 <!-- app/views/sigi/docentes/permisos.php -->
 
 <?php require __DIR__ . '/../../layouts/header.php'; ?>

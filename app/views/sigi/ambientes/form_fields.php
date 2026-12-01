@@ -1,3 +1,10 @@
+<?php
+/**
+ * @var array $ambiente
+ * @var bool $isEdit
+ * @var array $tipos_ambientes
+ */
+?>
 <div class="row">
     <div class="col-md-4 mb-2">
         <label class="form-label">Tipo de Ambiente *</label>

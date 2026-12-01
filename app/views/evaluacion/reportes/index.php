@@ -1,4 +1,20 @@
-<?php require __DIR__ . '/../../layouts/header.php'; ?>
+<?php
+/**
+ * @var array $docentes
+ * @var mixed $filtroModulo
+ * @var mixed $filtroPeriodo
+ * @var mixed $filtroPlan
+ * @var mixed $filtroPrograma
+ * @var mixed $filtroSemestre
+ * @var array $modulos
+ * @var string $periodoActualNombre
+ * @var array $planes
+ * @var array $programas
+ * @var bool $puedeVerTodos
+ * @var array $semestres
+ * @var array $unidades
+ */
+require __DIR__ . '/../../layouts/header.php'; ?>
 
 <div class="row">
     <div class="col-12">

@@ -1,4 +1,8 @@
-<?php require __DIR__ . '/../../layouts/header.php'; ?>
+<?php
+/**
+ * @var array $periodo
+ */
+require __DIR__ . '/../../layouts/header.php'; ?>
 <?php if (\Core\Auth::esDocenteAcademico()): ?>
     <div class="card p-2">
         <h3 class="mb-2">Mis Unidades Didácticas Programadas</h3>

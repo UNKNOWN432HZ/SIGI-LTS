@@ -1,3 +1,9 @@
+<?php
+/**
+ * @var array $modalidad
+ * @var array $tiposModalidad
+ */
+?>
 <div class="mb-3">
     <label class="form-label">Tipo *</label>
     <select name="id_tipo_modalidad" class="form-control" required>

@@ -1,4 +1,10 @@
-<?php require __DIR__ . '/../../layouts/header.php'; ?>
+<?php
+/**
+ * @var int $id_programa_selected
+ * @var array $programas
+ * @var array $sistema
+ */
+require __DIR__ . '/../../layouts/header.php'; ?>
 
 <!-- ===== FILTROS ===== -->
 <div class="card mb-3">

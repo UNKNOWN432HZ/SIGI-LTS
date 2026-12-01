@@ -1,3 +1,8 @@
+<?php
+/**
+ * @var array $programas
+ */
+?>
 <!-- Modal para Nómina de Matrícula -->
 <div class="modal fade" id="rep_calif_individual" tabindex="-1" role="dialog" aria-labelledby="repNominaLabel" aria-hidden="true">
     <div class="modal-dialog modal-lg" role="document">

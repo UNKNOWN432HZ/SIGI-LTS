@@ -1,3 +1,10 @@
+<?php
+/**
+ * @var array $estudiante
+ * @var array $planes
+ * @var array $programas
+ */
+?>
 <div class="row">
     <div class="col-md-3 mb-2">
         <label class="form-label">Tipo Documento</label>

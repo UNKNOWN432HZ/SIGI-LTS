@@ -1,3 +1,12 @@
+<?php
+/**
+ * @var array $datosSistema
+ * @var array $estudiantes
+ * @var array $info
+ * @var \TCPDF $pdf
+ * @var array $uds
+ */
+?>
 
 <?php
 $html = ob_get_clean();

@@ -1,3 +1,9 @@
+<?php
+/**
+ * @var mixed $csrfToken
+ * @var array $datosSistema
+ */
+?>
 <!DOCTYPE html>
 <html lang="es">
 

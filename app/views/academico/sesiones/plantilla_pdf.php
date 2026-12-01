@@ -1,4 +1,11 @@
 <?php
+/**
+ * @var array $activEval
+ * @var array $datosUnidad
+ * @var array $momentos
+ * @var bool $permitido
+ * @var array $sesion
+ */
 if (!$permitido) {
 ?>
     <h1>No tienes permiso para imprimir la sesión de aprendizaje</h1>
