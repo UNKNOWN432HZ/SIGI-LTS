@@ -1,5 +1,4 @@
 RewriteEngine On
-RewriteBase /
 
 # 1) Bloquear acceso directo a app/ y core/  
 #    Si alguien pide /app/Algo.php o /core/Model.php, devuelve 403

@@ -160,9 +160,18 @@ class App
         if (!empty($_GET['url'])) {
             $route = rtrim($_GET['url'], '/');
         } else {
-            $base  = '/'; // ajusta si cambias folder
-            $uri   = parse_url($_SERVER['REQUEST_URI'], PHP_URL_PATH) ?? '/';
-            $route = trim(substr($uri, strlen($base)), '/');
+            $base = str_replace('\\', '/', dirname(dirname($_SERVER['SCRIPT_NAME'] ?? '/')));
+            if ($base === '/' || $base === '.') {
+                $base = '';
+            }
+            $uri = parse_url($_SERVER['REQUEST_URI'] ?? '/', PHP_URL_PATH) ?? '/';
+            if ($base !== '' && stripos($uri, $base) === 0) {
+                $uri = substr($uri, strlen($base));
+            }
+            $route = trim($uri, '/');
+            if ($route === 'public' || stripos($route, 'public/') === 0) {
+                $route = trim(substr($route, 6), '/');
+            }
         }
         $route = filter_var($route, FILTER_SANITIZE_URL);
         // Aquí agregas la redirección a intranet si está vacío
